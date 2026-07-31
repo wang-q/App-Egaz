@@ -53,7 +53,7 @@ cat S288cvsSelf_axt.fas |
 
 ## minimap2
 
-```shell
+```bash
 cd ~/data/egaz
 
 # https://github.com/lh3/minimap2/blob/master/cookbook.md#constructing-self-homology-map
@@ -117,7 +117,7 @@ paf2dotplot png medium mm.filter.paf
 
 ## `wfmash -X`
 
-```shell
+```bash
 cd ~/data/egaz
 
 wfmash -X -p 70 S288c/chr.fasta S288c/chr.fasta > self.paf
@@ -273,4 +273,3 @@ bash selfS288c/4_circos.sh
 bash selfS288c/9_pack_up.sh
 
 ```
-
